@@ -1,0 +1,23 @@
+{
+  "model": "ae",
+  "arch": "ae_skip32_wide",
+  "n_params": 2368579,
+  "noise_std": 0.15,
+  "blur_sigma": 1.0,
+  "epochs": 5,
+  "beta": 0.0001,
+  "seed": 42,
+  "batch_size": 128,
+  "loss": "mse",
+  "mse": 0.0018364719345786782,
+  "psnr": 27.36015796661377,
+  "ssim_mean": 0.7263406464286098,
+  "ssim_std": 0.0937693864107132,
+  "kl": 0.0,
+  "val_mse": 0.0018324990380448078,
+  "val_psnr": 27.369563579559326,
+  "val_ssim_mean": 0.7270520232562666,
+  "val_ssim_std": 0.09415164589881897,
+  "baseline_mse": 0.021949245911473198,
+  "baseline_psnr": 16.585804224014282
+}

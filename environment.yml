@@ -1,0 +1,17 @@
+name: eurosat-clean
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - scikit-image
+  - jupyter
+  - ipykernel
+  - pytest
+  - pip
+  - pip:
+      - torch
+      - torchvision
